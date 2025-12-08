@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import { Link, useLocation } from 'react-router-dom';
 import { Menu, X, Phone, Mail } from 'lucide-react';
 import { navLinks } from '@/data/products';
 import { cn } from '@/lib/utils';
@@ -6,36 +7,20 @@ import { cn } from '@/lib/utils';
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
-  const [activeSection, setActiveSection] = useState('home');
+  const location = useLocation();
 
   useEffect(() => {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 50);
-
-      // Update active section based on scroll position
-      const sections = navLinks.map(link => link.href.replace('#', ''));
-      for (const section of sections.reverse()) {
-        const element = document.getElementById(section);
-        if (element) {
-          const rect = element.getBoundingClientRect();
-          if (rect.top <= 150) {
-            setActiveSection(section);
-            break;
-          }
-        }
-      }
     };
 
     window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  const scrollToSection = (href: string) => {
-    const element = document.querySelector(href);
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
-    }
-    setIsMenuOpen(false);
+  const isActive = (href: string) => {
+    if (href === '/') return location.pathname === '/';
+    return location.pathname.startsWith(href);
   };
 
   return (
@@ -69,7 +54,7 @@ const Header = () => {
         <div className="container-section">
           <nav className="flex items-center justify-between h-20">
             {/* Logo */}
-            <a href="#home" className="flex items-center gap-3 group" onClick={(e) => { e.preventDefault(); scrollToSection('#home'); }}>
+            <Link to="/" className="flex items-center gap-3 group">
               <div className="relative">
                 <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-accent to-orange-400 flex items-center justify-center shadow-lg group-hover:shadow-glow transition-shadow duration-300">
                   <span className="text-accent-foreground font-display font-bold text-xl">N</span>
@@ -79,32 +64,29 @@ const Header = () => {
                 <span className="font-display font-bold text-2xl text-foreground tracking-tight">NAAM</span>
                 <span className="text-xs text-muted-foreground -mt-1">HSE India</span>
               </div>
-            </a>
+            </Link>
 
             {/* Desktop Navigation */}
             <div className="hidden lg:flex items-center gap-8">
               {navLinks.map((link) => (
-                <button
+                <Link
                   key={link.name}
-                  onClick={() => scrollToSection(link.href)}
+                  to={link.href}
                   className={cn(
                     'nav-link py-2',
-                    activeSection === link.href.replace('#', '') && 'nav-link-active'
+                    isActive(link.href) && 'nav-link-active'
                   )}
                 >
                   {link.name}
-                </button>
+                </Link>
               ))}
             </div>
 
             {/* CTA Button */}
             <div className="hidden lg:flex items-center gap-4">
-              <button
-                onClick={() => scrollToSection('#contact')}
-                className="btn-primary"
-              >
+              <Link to="/contact" className="btn-primary">
                 Get a Quote
-              </button>
+              </Link>
             </div>
 
             {/* Mobile Menu Button */}
@@ -127,26 +109,28 @@ const Header = () => {
         >
           <div className="container-section py-4 space-y-2">
             {navLinks.map((link) => (
-              <button
+              <Link
                 key={link.name}
-                onClick={() => scrollToSection(link.href)}
+                to={link.href}
+                onClick={() => setIsMenuOpen(false)}
                 className={cn(
                   'block w-full text-left px-4 py-3 rounded-lg transition-colors',
-                  activeSection === link.href.replace('#', '')
+                  isActive(link.href)
                     ? 'bg-accent/10 text-accent font-medium'
                     : 'hover:bg-secondary'
                 )}
               >
                 {link.name}
-              </button>
+              </Link>
             ))}
             <div className="pt-4 border-t border-border">
-              <button
-                onClick={() => scrollToSection('#contact')}
-                className="btn-primary w-full"
+              <Link
+                to="/contact"
+                onClick={() => setIsMenuOpen(false)}
+                className="btn-primary w-full text-center block"
               >
                 Get a Quote
-              </button>
+              </Link>
             </div>
           </div>
         </div>
