@@ -5,6 +5,8 @@ export interface Product {
   image: string;
   category: string;
   featured?: boolean;
+  price?: string;
+  specifications?: string[];
 }
 
 export interface Category {
@@ -32,7 +34,7 @@ export interface Stat {
   icon: string;
 }
 
-export const featuredProducts: Product[] = [
+export const allProducts: Product[] = [
   {
     id: "1",
     name: "ES83AC Auto Soap Dispenser",
@@ -40,14 +42,18 @@ export const featuredProducts: Product[] = [
     image: "https://euronics.co.in/wp-content/uploads/2024/04/ES83AC-IMG1-1-jpg.webp",
     category: "Hygiene",
     featured: true,
+    price: "Contact for Price",
+    specifications: ["Touchless operation", "1000ml capacity", "Battery operated", "Adjustable dosage"],
   },
   {
     id: "2",
-    name: "Non-sparking Tools",
+    name: "Non-sparking Tools Set",
     description: "Electrical and Non-Sparking Products are specialized tools and equipment designed to operate safely in explosive or hazardous environments.",
     image: "https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400&h=300&fit=crop",
     category: "Safety Tools",
     featured: true,
+    price: "Contact for Price",
+    specifications: ["Beryllium copper alloy", "Spark-resistant", "ATEX certified", "Complete set"],
   },
   {
     id: "3",
@@ -56,22 +62,28 @@ export const featuredProducts: Product[] = [
     image: "https://images.unsplash.com/photo-1504148455328-c376907d081c?w=400&h=300&fit=crop",
     category: "Ladders",
     featured: true,
+    price: "Contact for Price",
+    specifications: ["Fiberglass construction", "Non-conductive", "Anti-slip steps", "Multiple heights available"],
   },
   {
     id: "4",
-    name: "Metal Detector",
+    name: "Metal Detector MD-500",
     description: "The Metal Detector quickly finds metal objects with high precision. It's lightweight and easy to use for security and industrial applications.",
     image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop",
     category: "Automation",
     featured: true,
+    price: "Contact for Price",
+    specifications: ["High sensitivity", "Audio & visual alerts", "Rechargeable battery", "Adjustable sensitivity"],
   },
   {
     id: "5",
-    name: "Mobile Bin",
+    name: "Mobile Bin 120L",
     description: "A versatile and portable storage solution designed for organizing tools, equipment, and accessories in industrial and commercial settings.",
     image: "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?w=400&h=300&fit=crop",
     category: "Waste Management",
     featured: true,
+    price: "Contact for Price",
+    specifications: ["120L capacity", "Heavy-duty wheels", "UV resistant", "Easy to clean"],
   },
   {
     id: "6",
@@ -80,12 +92,70 @@ export const featuredProducts: Product[] = [
     image: "https://images.unsplash.com/photo-1524484485831-a92ffc0de03f?w=400&h=300&fit=crop",
     category: "Lighting",
     featured: true,
+    price: "Contact for Price",
+    specifications: ["Zone 1 & 2 certified", "LED technology", "IP66 rated", "Corrosion resistant"],
+  },
+  {
+    id: "7",
+    name: "Anti-Fatigue Mat Premium",
+    description: "Premium anti-fatigue mat designed to reduce stress on workers' feet, legs, and back during prolonged standing.",
+    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop",
+    category: "Mats",
+    price: "Contact for Price",
+    specifications: ["Ergonomic design", "Oil resistant", "Anti-slip surface", "Multiple sizes"],
+  },
+  {
+    id: "8",
+    name: "Fire Extinguisher ABC Type",
+    description: "Multi-purpose dry chemical fire extinguisher suitable for Class A, B, and C fires in industrial and commercial settings.",
+    image: "https://images.unsplash.com/photo-1558449028-b53a39d100fc?w=400&h=300&fit=crop",
+    category: "Fire Safety",
+    price: "Contact for Price",
+    specifications: ["ABC rated", "ISI marked", "Easy operation", "Wall mount included"],
+  },
+  {
+    id: "9",
+    name: "Lockout Tagout Station",
+    description: "Complete lockout tagout station with all essential devices for safe equipment isolation during maintenance.",
+    image: "https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400&h=300&fit=crop",
+    category: "Lockout Tagout",
+    price: "Contact for Price",
+    specifications: ["Wall mounted", "Includes padlocks", "Multiple hasps", "Tag holders"],
+  },
+  {
+    id: "10",
+    name: "Parking Barrier System",
+    description: "Automatic parking barrier system with remote control for secure access management in parking facilities.",
+    image: "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=400&h=300&fit=crop",
+    category: "Automation",
+    price: "Contact for Price",
+    specifications: ["Remote control", "Auto-close feature", "Solar option", "Heavy duty"],
+  },
+  {
+    id: "11",
+    name: "Industrial Hand Sanitizer Dispenser",
+    description: "Heavy-duty automatic hand sanitizer dispenser for high-traffic industrial and commercial areas.",
+    image: "https://euronics.co.in/wp-content/uploads/2024/04/ES83AC-IMG1-1-jpg.webp",
+    category: "Hygiene",
+    price: "Contact for Price",
+    specifications: ["Touchless sensor", "Large capacity", "Drip tray included", "ABS construction"],
+  },
+  {
+    id: "12",
+    name: "FRP Extension Ladder",
+    description: "Fiberglass reinforced plastic extension ladder for electrical and industrial applications requiring non-conductivity.",
+    image: "https://images.unsplash.com/photo-1504148455328-c376907d081c?w=400&h=300&fit=crop",
+    category: "Ladders",
+    price: "Contact for Price",
+    specifications: ["Non-conductive", "Heavy duty rungs", "Rope & pulley system", "Multiple lengths"],
   },
 ];
 
+export const featuredProducts = allProducts.filter(p => p.featured);
+
 export const categories: Category[] = [
   {
-    id: "mat",
+    id: "mats",
     name: "Industrial Mats",
     image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop",
     description: "Premium floor mats for industrial safety and comfort",
@@ -124,6 +194,27 @@ export const categories: Category[] = [
     name: "Automation",
     image: "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=400&h=300&fit=crop",
     description: "Parking barriers, metal detectors, and more",
+    productCount: 35,
+  },
+  {
+    id: "safety-tools",
+    name: "Safety Tools",
+    image: "https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400&h=300&fit=crop",
+    description: "Non-sparking and electrical safety tools",
+    productCount: 45,
+  },
+  {
+    id: "lighting",
+    name: "Lighting",
+    image: "https://images.unsplash.com/photo-1524484485831-a92ffc0de03f?w=400&h=300&fit=crop",
+    description: "Flameproof and industrial lighting solutions",
+    productCount: 30,
+  },
+  {
+    id: "waste-management",
+    name: "Waste Management",
+    image: "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?w=400&h=300&fit=crop",
+    description: "Bins and waste disposal solutions",
     productCount: 35,
   },
 ];
@@ -215,9 +306,9 @@ export const contactInfo = {
 };
 
 export const navLinks = [
-  { name: "Home", href: "#home" },
-  { name: "About", href: "#about" },
-  { name: "Products", href: "#products" },
-  { name: "Categories", href: "#categories" },
-  { name: "Contact", href: "#contact" },
+  { name: "Home", href: "/" },
+  { name: "About", href: "/about" },
+  { name: "Products", href: "/products" },
+  { name: "Categories", href: "/categories" },
+  { name: "Contact", href: "/contact" },
 ];
