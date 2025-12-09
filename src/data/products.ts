@@ -217,6 +217,41 @@ export const categories: Category[] = [
     description: "Bins and waste disposal solutions",
     productCount: 35,
   },
+  {
+    id: "traffic-safety",
+    name: "Traffic Safety Products",
+    image: "https://images.unsplash.com/photo-1566159196927-0c27b8c63e4d?w=400&h=300&fit=crop",
+    description: "Speed bumps, mirrors, delineators, and dock bumpers.",
+    productCount: allProducts.filter((p) => p.category === "Traffic Safety Products").length,
+  },
+  {
+    id: "first-aid",
+    name: "First Aid Center",
+    image: "https://images.unsplash.com/photo-1579753736502-0e98031e428c?w=400&h=300&fit=crop",
+    description: "Wheelchairs, examination tables, and medical supplies.",
+    productCount: allProducts.filter((p) => p.category === "First Aid Center").length,
+  },
+  {
+    id: "eye-wash-shower",
+    name: "SS Eye Wash Shower",
+    image: "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&h=300&fit=crop",
+    description: "Emergency eye wash and shower stations.",
+    productCount: allProducts.filter((p) => p.category === "SS Eye Wash Shower").length,
+  },
+  {
+    id: "gas-detector",
+    name: "Online Gas Detector",
+    image: "https://images.unsplash.com/photo-1581092921461-eab62e97a2aa?w=400&h=300&fit=crop",
+    description: "Fixed and portable gas detection systems.",
+    productCount: allProducts.filter((p) => p.category === "Online Gas Detector").length,
+  },
+  {
+    id: "industrial-fans",
+    name: "Industrial Fan Wireness",
+    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop",
+    description: "High-efficiency industrial fans and safety covers.",
+    productCount: allProducts.filter((p) => p.category === "Industrial Fan Wireness").length,
+  },
 ];
 
 export const testimonials: Testimonial[] = [
