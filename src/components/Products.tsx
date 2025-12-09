@@ -1,28 +1,31 @@
-import { useState } from 'react';
-import { ChevronLeft, ChevronRight, Sparkles } from 'lucide-react';
-import { featuredProducts } from '@/data/products';
-import ProductCard from './ProductCard';
-import { cn } from '@/lib/utils';
+import { useState } from "react";
+import { ChevronLeft, ChevronRight, Sparkles } from "lucide-react";
+import { useNavigate } from "react-router-dom";
+import { featuredProducts } from "@/data/products";
+import ProductCard from "./ProductCard";
+import { cn } from "@/lib/utils";
+import { useCart } from "@/hooks/useCart";
 
 const Products = () => {
   const [startIndex, setStartIndex] = useState(0);
   const itemsPerPage = 3;
+  const navigate = useNavigate();
+  const { addToCart } = useCart();
 
   const canGoNext = startIndex + itemsPerPage < featuredProducts.length;
   const canGoPrev = startIndex > 0;
 
-  const visibleProducts = featuredProducts.slice(startIndex, startIndex + itemsPerPage);
+  const visibleProducts = featuredProducts.slice(
+    startIndex,
+    startIndex + itemsPerPage
+  );
 
   const goNext = () => {
-    if (canGoNext) {
-      setStartIndex(startIndex + 1);
-    }
+    if (canGoNext) setStartIndex((prev) => prev + 1);
   };
 
   const goPrev = () => {
-    if (canGoPrev) {
-      setStartIndex(startIndex - 1);
-    }
+    if (canGoPrev) setStartIndex((prev) => prev - 1);
   };
 
   return (
@@ -41,8 +44,8 @@ const Products = () => {
               Pick Our <span className="gradient-text">Best Sellers</span>
             </h2>
             <p className="section-subheading">
-              Discover our most popular industrial safety and hygiene products trusted by 
-              thousands of businesses across India.
+              Discover our most popular industrial safety and hygiene products
+              trusted by thousands of businesses across India.
             </p>
           </div>
 
@@ -52,10 +55,10 @@ const Products = () => {
               onClick={goPrev}
               disabled={!canGoPrev}
               className={cn(
-                'w-12 h-12 rounded-full border-2 flex items-center justify-center transition-all',
+                "w-12 h-12 rounded-full border-2 flex items-center justify-center transition-all",
                 canGoPrev
-                  ? 'border-border hover:border-accent hover:bg-accent hover:text-accent-foreground cursor-pointer'
-                  : 'border-border/50 text-muted-foreground cursor-not-allowed'
+                  ? "border-border hover:border-accent hover:bg-accent hover:text-accent-foreground cursor-pointer"
+                  : "border-border/50 text-muted-foreground cursor-not-allowed"
               )}
               aria-label="Previous products"
             >
@@ -65,10 +68,10 @@ const Products = () => {
               onClick={goNext}
               disabled={!canGoNext}
               className={cn(
-                'w-12 h-12 rounded-full border-2 flex items-center justify-center transition-all',
+                "w-12 h-12 rounded-full border-2 flex items-center justify-center transition-all",
                 canGoNext
-                  ? 'border-border hover:border-accent hover:bg-accent hover:text-accent-foreground cursor-pointer'
-                  : 'border-border/50 text-muted-foreground cursor-not-allowed'
+                  ? "border-border hover:border-accent hover:bg-accent hover:text-accent-foreground cursor-pointer"
+                  : "border-border/50 text-muted-foreground cursor-not-allowed"
               )}
               aria-label="Next products"
             >
@@ -85,14 +88,20 @@ const Products = () => {
               className="animate-fade-in"
               style={{ animationDelay: `${index * 0.1}s` }}
             >
-              <ProductCard product={product} />
+              <ProductCard
+                product={product}
+                onAddToCart={() => addToCart(product)}
+              />
             </div>
           ))}
         </div>
 
         {/* View All Button */}
         <div className="mt-12 text-center">
-          <button className="btn-secondary">
+          <button
+            className="btn-secondary"
+            onClick={() => navigate("/products")}
+          >
             View All Products
           </button>
         </div>

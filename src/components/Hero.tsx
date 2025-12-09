@@ -122,7 +122,7 @@ const Hero = () => {
               <div className="absolute inset-0 rounded-full border-2 border-accent/20 animate-pulse" />
               <div className="absolute inset-8 rounded-full border-2 border-accent/30 animate-pulse" style={{ animationDelay: '0.5s' }} />
               <div className="absolute inset-16 rounded-full border-2 border-accent/40 animate-pulse" style={{ animationDelay: '1s' }} />
-              
+
               {/* Center Logo */}
               <div className="absolute inset-0 flex items-center justify-center">
                 <div className="w-48 h-48 rounded-full bg-gradient-to-br from-accent to-orange-400 flex items-center justify-center shadow-glow animate-float">
@@ -147,42 +147,24 @@ const Hero = () => {
 
       {/* Slide Controls */}
       <div className="absolute bottom-8 left-0 right-0">
-        <div className="container-section flex items-center justify-between">
-          {/* Navigation Arrows */}
-          <div className="flex items-center gap-3">
-            <button
-              onClick={goToPrevSlide}
-              className="w-12 h-12 rounded-full border-2 border-primary-foreground/30 flex items-center justify-center text-primary-foreground/70 hover:bg-primary-foreground/10 hover:border-primary-foreground/50 transition-all"
-              aria-label="Previous slide"
-            >
-              <ChevronLeft className="h-5 w-5" />
-            </button>
-            <button
-              onClick={goToNextSlide}
-              className="w-12 h-12 rounded-full border-2 border-primary-foreground/30 flex items-center justify-center text-primary-foreground/70 hover:bg-primary-foreground/10 hover:border-primary-foreground/50 transition-all"
-              aria-label="Next slide"
-            >
-              <ChevronRight className="h-5 w-5" />
-            </button>
-          </div>
 
-          {/* Slide Indicators */}
-          <div className="flex items-center gap-3">
-            {heroSlides.map((_, index) => (
-              <button
-                key={index}
-                onClick={() => goToSlide(index)}
-                className={cn(
-                  'h-2 rounded-full transition-all duration-300',
-                  currentSlide === index
-                    ? 'w-8 bg-accent'
-                    : 'w-2 bg-primary-foreground/30 hover:bg-primary-foreground/50'
-                )}
-                aria-label={`Go to slide ${index + 1}`}
-              />
-            ))}
-          </div>
+        {/* Slide Indicators */}
+        <div className="flex justify-center items-center gap-3">
+          {heroSlides.map((_, index) => (
+            <button
+              key={index}
+              onClick={() => goToSlide(index)}
+              className={cn(
+                'h-2 rounded-full transition-all duration-300',
+                currentSlide === index
+                  ? 'w-8 bg-accent'
+                  : 'w-2 bg-primary-foreground/30 hover:bg-primary-foreground/50'
+              )}
+              aria-label={`Go to slide ${index + 1}`}
+            />
+          ))}
         </div>
+
       </div>
     </section>
   );

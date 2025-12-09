@@ -1,13 +1,16 @@
 import { useState, useEffect } from 'react';
-import { Link, useLocation } from 'react-router-dom';
-import { Menu, X, Phone, Mail } from 'lucide-react';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
+import { Menu, X, ShoppingCart } from 'lucide-react';
 import { navLinks } from '@/data/products';
 import { cn } from '@/lib/utils';
+import logo from '@/images/naamlogo.jpg'
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
   const location = useLocation();
+  const navigate = useNavigate();
+  const count = JSON.parse(localStorage.getItem("cartItems") || "[]").length;
 
   useEffect(() => {
     const handleScroll = () => {
@@ -25,23 +28,6 @@ const Header = () => {
 
   return (
     <>
-      {/* Top Bar */}
-      <div className="hidden lg:block bg-primary text-primary-foreground py-2">
-        <div className="container-section flex justify-between items-center text-sm">
-          <div className="flex items-center gap-6">
-            <a href="tel:+919876543210" className="flex items-center gap-2 hover:text-accent transition-colors">
-              <Phone className="h-4 w-4" />
-              <span>+91 98765 43210</span>
-            </a>
-            <a href="mailto:info@naamhseind.com" className="flex items-center gap-2 hover:text-accent transition-colors">
-              <Mail className="h-4 w-4" />
-              <span>info@naamhseind.com</span>
-            </a>
-          </div>
-          <p className="text-primary-foreground/80">Your Trusted Partner in Industrial Safety Solutions</p>
-        </div>
-      </div>
-
       {/* Main Header */}
       <header
         className={cn(
@@ -56,13 +42,21 @@ const Header = () => {
             {/* Logo */}
             <Link to="/" className="flex items-center gap-3 group">
               <div className="relative">
-                <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-accent to-orange-400 flex items-center justify-center shadow-lg group-hover:shadow-glow transition-shadow duration-300">
-                  <span className="text-accent-foreground font-display font-bold text-xl">N</span>
+                <div className="w-12 h-12 rounded-xl flex items-center justify-center shadow-lg group-hover:shadow-glow transition-shadow duration-300">
+                  <img
+                    src={logo}
+                    alt="NAAM HSE India logo"
+                    className="w-12 h-12 object-contain rounded-lg bg-white"
+                  />
                 </div>
               </div>
               <div className="flex flex-col">
-                <span className="font-display font-bold text-2xl text-foreground tracking-tight">NAAM</span>
-                <span className="text-xs text-muted-foreground -mt-1">HSE India</span>
+                <span className="font-display font-bold text-2xl text-foreground tracking-tight">
+                  NAAM
+                </span>
+                <span className="text-xs text-muted-foreground -mt-1">
+                  HSE India
+                </span>
               </div>
             </Link>
 
@@ -84,9 +78,18 @@ const Header = () => {
 
             {/* CTA Button */}
             <div className="hidden lg:flex items-center gap-4">
-              <Link to="/contact" className="btn-primary">
-                Get a Quote
-              </Link>
+              <button
+                onClick={() => navigate('/cart')}
+                className="btn-primary relative"
+              >
+                <ShoppingCart className="h-4 w-4" />
+                <span className='ml-2'>Cart</span>
+                {count > 0 && (
+                  <span className="absolute -top-2 -right-2 bg-accent text-accent-foreground rounded-full text-xs w-5 h-5 flex items-center justify-center">
+                    {count}
+                  </span>
+                )}
+              </button>
             </div>
 
             {/* Mobile Menu Button */}
@@ -124,13 +127,20 @@ const Header = () => {
               </Link>
             ))}
             <div className="pt-4 border-t border-border">
-              <Link
-                to="/contact"
-                onClick={() => setIsMenuOpen(false)}
-                className="btn-primary w-full text-center block"
+              <button
+                onClick={() => {
+                  setIsMenuOpen(false);
+                  navigate("/cart");
+                }}
+                className="btn-primary w-full text-center relative"
               >
-                Get a Quote
-              </Link>
+                Cart
+                {count > 0 && (
+                  <span className="absolute -top-2 -right-2 bg-accent text-accent-foreground rounded-full text-xs w-5 h-5 flex items-center justify-center">
+                    {count}
+                  </span>
+                )}
+              </button>
             </div>
           </div>
         </div>

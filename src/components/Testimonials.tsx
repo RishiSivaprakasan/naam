@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { ChevronLeft, ChevronRight, Quote, Star } from 'lucide-react';
 import { testimonials } from '@/data/products';
 import { cn } from '@/lib/utils';
@@ -14,9 +14,19 @@ const Testimonials = () => {
     setCurrentIndex((prev) => (prev - 1 + testimonials.length) % testimonials.length);
   };
 
+  // 🔥 Auto slide every 3 seconds
+  useEffect(() => {
+    const interval = setInterval(() => {
+      goToNext();
+    }, 3000);
+
+    return () => clearInterval(interval); // cleanup when unmounting
+  }, []);
+
   return (
     <section className="py-20 lg:py-32 bg-secondary/30">
       <div className="container-section">
+
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
           <span className="inline-block px-4 py-1.5 rounded-full bg-accent/10 text-accent text-sm font-semibold">
@@ -33,6 +43,7 @@ const Testimonials = () => {
         {/* Testimonials Carousel */}
         <div className="relative max-w-4xl mx-auto">
           <div className="testimonial-card relative overflow-hidden">
+
             {/* Quote Icon */}
             <div className="absolute top-6 right-6 w-16 h-16 rounded-full bg-accent/10 flex items-center justify-center">
               <Quote className="h-8 w-8 text-accent" />
@@ -79,7 +90,7 @@ const Testimonials = () => {
             </div>
           </div>
 
-          {/* Navigation */}
+          {/* Navigation Controls & Indicators */}
           <div className="flex items-center justify-center gap-4 mt-8">
             <button
               onClick={goToPrev}
@@ -89,7 +100,6 @@ const Testimonials = () => {
               <ChevronLeft className="h-5 w-5" />
             </button>
 
-            {/* Indicators */}
             <div className="flex items-center gap-2">
               {testimonials.map((_, index) => (
                 <button
@@ -97,9 +107,7 @@ const Testimonials = () => {
                   onClick={() => setCurrentIndex(index)}
                   className={cn(
                     'h-2 rounded-full transition-all duration-300',
-                    currentIndex === index
-                      ? 'w-8 bg-accent'
-                      : 'w-2 bg-border hover:bg-muted-foreground'
+                    currentIndex === index ? 'w-8 bg-accent' : 'w-2 bg-border hover:bg-muted-foreground'
                   )}
                   aria-label={`Go to testimonial ${index + 1}`}
                 />

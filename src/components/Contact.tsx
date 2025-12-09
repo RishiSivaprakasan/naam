@@ -3,6 +3,8 @@ import { Send, Phone, Mail, MapPin, Clock } from 'lucide-react';
 import { contactInfo } from '@/data/products';
 import { useToast } from '@/hooks/use-toast';
 
+const STORAGE_KEY = "contactSubmissions";
+
 const Contact = () => {
   const { toast } = useToast();
   const [formData, setFormData] = useState({
@@ -14,7 +16,9 @@ const Contact = () => {
   });
   const [isSubmitting, setIsSubmitting] = useState(false);
 
-  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
+  const handleChange = (
+    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>
+  ) => {
     setFormData({ ...formData, [e.target.name]: e.target.value });
   };
 
@@ -26,7 +30,25 @@ const Contact = () => {
     await new Promise((resolve) => setTimeout(resolve, 1500));
 
     console.log('Form submitted:', formData);
-    
+
+    // 🔹 SAVE TO LOCAL STORAGE
+    try {
+      const existing = localStorage.getItem(STORAGE_KEY);
+      const parsed = existing ? JSON.parse(existing) : [];
+
+      const newSubmission = {
+        ...formData,
+        submittedAt: new Date().toISOString(),
+      };
+
+      const updated = [...parsed, newSubmission];
+
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(updated));
+      console.log("Saved to localStorage:", updated);
+    } catch (error) {
+      console.error("Error saving to localStorage", error);
+    }
+
     toast({
       title: "Message Sent!",
       description: "Thank you for contacting us. We'll get back to you soon.",
@@ -56,7 +78,7 @@ const Contact = () => {
                 Let's Start a <span className="gradient-text">Conversation</span>
               </h2>
               <p className="section-subheading">
-                Have questions about our products? Need a custom quote? Our team is here to help you 
+                Have questions about our products? Need a custom quote? Our team is here to help you
                 find the perfect solutions for your industrial needs.
               </p>
             </div>
@@ -75,18 +97,27 @@ const Contact = () => {
                 </div>
               </a>
 
-              <a
-                href={`mailto:${contactInfo.email}`}
-                className="flex items-start gap-4 p-4 rounded-xl bg-card border border-border hover:border-accent hover:shadow-md transition-all group"
-              >
-                <div className="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center flex-shrink-0 group-hover:bg-accent group-hover:text-accent-foreground transition-colors">
-                  <Mail className="h-5 w-5 text-accent group-hover:text-accent-foreground" />
-                </div>
-                <div>
+              <div className="flex flex-col gap-2 p-4 rounded-xl bg-card border border-border hover:shadow-md transition-all">
+                <div className="flex items-center gap-4">
+                  <div className="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center flex-shrink-0">
+                    <Mail className="h-5 w-5 text-accent" />
+                  </div>
                   <p className="font-semibold text-foreground">Email</p>
-                  <p className="text-muted-foreground">{contactInfo.email}</p>
                 </div>
-              </a>
+
+                <div className="flex flex-col pl-16 gap-1">
+                  {contactInfo.emails.map((email) => (
+                    <a
+                      key={email}
+                      href={`mailto:${email}`}
+                      className="text-muted-foreground hover:text-accent transition-colors text-sm"
+                    >
+                      {email}
+                    </a>
+                  ))}
+                </div>
+              </div>
+
 
               <div className="flex items-start gap-4 p-4 rounded-xl bg-card border border-border">
                 <div className="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center flex-shrink-0">
