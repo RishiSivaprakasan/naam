@@ -72,6 +72,23 @@ import vest from "@/images/products/traffic/vest.webp";
 import bumpers from "@/images/products/traffic/bumpers.webp";
 import dtype from "@/images/products/traffic/dtype.jpg";
 
+// Category images
+import categoryMats from "@/assets/categories/industrial-mats.jpg";
+import categoryHygiene from "@/assets/categories/hygiene-products.jpg";
+import categoryFireSafety from "@/assets/categories/fire-safety.jpg";
+import categoryWaste from "@/assets/categories/waste-management.jpg";
+import categoryLockout from "@/assets/categories/lockout-tagout.jpg";
+import categoryAutomation from "@/assets/categories/automation-products.jpg";
+import categoryLadders from "@/assets/categories/industrial-ladders.jpg";
+import categoryLights from "@/assets/categories/flameproof-lights.jpg";
+import categoryTools from "@/assets/categories/non-sparking-tools.jpg";
+import categorySS from "@/assets/categories/ss-products.jpg";
+import categoryTraffic from "@/assets/categories/traffic-safety.jpg";
+import categoryFirstAid from "@/assets/categories/first-aid.jpg";
+import categoryEyeWash from "@/assets/categories/eye-wash-shower.jpg";
+import categoryGas from "@/assets/categories/gas-detector.jpg";
+import categoryFans from "@/assets/categories/industrial-fans.jpg";
+
 export interface Product {
   id: string;
   name: string;
@@ -1830,8 +1847,7 @@ export const categories: Category[] = [
   {
     id: "mats",
     name: "Industrial Mats",
-    image:
-      "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop",
+    image: categoryMats,
     description: "Premium floor mats for industrial safety and comfort",
     productCount: allProducts.filter((p) => p.category === "Industrial Mats")
       .length,
@@ -1839,8 +1855,7 @@ export const categories: Category[] = [
   {
     id: "hygiene",
     name: "Hygiene Products",
-    image:
-      "https://euronics.co.in/wp-content/uploads/2024/04/ES83AC-IMG1-1-jpg.webp",
+    image: categoryHygiene,
     description: "Touchless dispensers and sanitization solutions",
     productCount: allProducts.filter((p) => p.category === "Hygiene Products")
       .length,
@@ -1848,8 +1863,7 @@ export const categories: Category[] = [
   {
     id: "fire-safety",
     name: "Fire Safety",
-    image:
-      "https://images.unsplash.com/photo-1558449028-b53a39d100fc?w=400&h=300&fit=crop",
+    image: categoryFireSafety,
     description: "Complete fire protection equipment and systems",
     productCount: allProducts.filter((p) => p.category === "Fire Safety")
       .length,
@@ -1857,8 +1871,7 @@ export const categories: Category[] = [
   {
     id: "lockout-tagout",
     name: "Lockout Tagout",
-    image:
-      "https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400&h=300&fit=crop",
+    image: categoryLockout,
     description: "Safety systems to prevent accidental machine startup",
     productCount: allProducts.filter((p) => p.category === "Lockout Tagout")
       .length,
@@ -1866,8 +1879,7 @@ export const categories: Category[] = [
   {
     id: "ladders",
     name: "Safety Ladders",
-    image:
-      "https://images.unsplash.com/photo-1504148455328-c376907d081c?w=400&h=300&fit=crop",
+    image: categoryLadders,
     description: "FRP and aluminum ladders for safe access",
     productCount: allProducts.filter((p) => p.category === "Safety Ladders")
       .length,
@@ -1875,8 +1887,7 @@ export const categories: Category[] = [
   {
     id: "automation",
     name: "Automation",
-    image:
-      "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=400&h=300&fit=crop",
+    image: categoryAutomation,
     description: "Parking barriers, metal detectors, and more",
     productCount: allProducts.filter((p) => p.category === "Automation")
       .length,
@@ -1884,8 +1895,7 @@ export const categories: Category[] = [
   {
     id: "safety-tools",
     name: "Safety Tools",
-    image:
-      "https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400&h=300&fit=crop",
+    image: categoryTools,
     description: "Non-sparking and electrical safety tools",
     productCount: allProducts.filter((p) => p.category === "Safety Tools")
       .length,
@@ -1893,16 +1903,14 @@ export const categories: Category[] = [
   {
     id: "lighting",
     name: "Lighting",
-    image:
-      "https://images.unsplash.com/photo-1524484485831-a92ffc0de03f?w=400&h=300&fit=crop",
+    image: categoryLights,
     description: "Flameproof and industrial lighting solutions",
     productCount: allProducts.filter((p) => p.category === "Lighting").length,
   },
   {
     id: "waste-management",
     name: "Waste Management",
-    image:
-      "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?w=400&h=300&fit=crop",
+    image: categoryWaste,
     description: "Bins and waste disposal solutions",
     productCount: allProducts.filter((p) => p.category === "Waste Management")
       .length,
@@ -1910,8 +1918,7 @@ export const categories: Category[] = [
   {
     id: "traffic-safety",
     name: "Traffic Safety Products",
-    image:
-      "https://unsplash.com/photos/a-yellow-and-red-street-sign-sitting-on-the-side-of-a-road-BH-skUQfXMs",
+    image: categoryTraffic,
     description: "Speed bumps, mirrors, delineators, and dock bumpers.",
     productCount: allProducts.filter(
       (p) => p.category === "Traffic Safety Products"
@@ -1920,17 +1927,15 @@ export const categories: Category[] = [
   {
     id: "first-aid",
     name: "First Aid Center",
-    image:
-      "https://www.pexels.com/photo/first-aid-kit-on-gray-background-5673523/?w=400&h=300&fit=crop",
+    image: categoryFirstAid,
     description: "Wheelchairs, examination tables, and medical supplies.",
-    productCount: allProducts.filter((p) => p.category === "First Aid Center").length,
-  }
-  ,
+    productCount: allProducts.filter((p) => p.category === "First Aid Center")
+      .length,
+  },
   {
     id: "eye-wash-shower",
     name: "SS Eye Wash Shower",
-    image:
-      "https://images.unsplash.com/photo-1517420584480-1a1a5b8e9f29?w=400&h=300&fit=crop",
+    image: categoryEyeWash,
     description: "Emergency eye wash and shower stations.",
     productCount: allProducts.filter(
       (p) => p.category === "SS Eye Wash Shower"
@@ -1939,8 +1944,7 @@ export const categories: Category[] = [
   {
     id: "gas-detector",
     name: "Online Gas Detector",
-    image:
-      "https://images.unsplash.com/photo-1621251912948-43d1a8f6d6c8?w=400&h=300&fit=crop",
+    image: categoryGas,
     description: "Fixed and portable gas detection systems.",
     productCount: allProducts.filter(
       (p) => p.category === "Online Gas Detector"
@@ -1949,12 +1953,19 @@ export const categories: Category[] = [
   {
     id: "industrial-fans",
     name: "Industrial Fan Wireness",
-    image:
-      "https://images.unsplash.com/photo-1518770660439-4452cd5f10b7?w=400&h=300&fit=crop",
+    image: categoryFans,
     description: "High-efficiency industrial fans and safety covers.",
     productCount: allProducts.filter(
       (p) => p.category === "Industrial Fan Wireness"
     ).length,
+  },
+  {
+    id: "ss-products",
+    name: "SS Products",
+    image: categorySS,
+    description: "Stainless steel industrial equipment and solutions.",
+    productCount: allProducts.filter((p) => p.category === "SS Products")
+      .length,
   },
 ];
 
@@ -2034,41 +2045,6 @@ export const donationEvents = [
     donors: 20,
     image: blood3,
     description: "Marathon",
-  },
-  {
-    id: "traffic-safety",
-    name: "Traffic Safety Products",
-    image: "https://images.unsplash.com/photo-1566159196927-0c27b8c63e4d?w=400&h=300&fit=crop",
-    description: "Speed bumps, mirrors, delineators, and dock bumpers.",
-    productCount: allProducts.filter((p) => p.category === "Traffic Safety Products").length,
-  },
-  {
-    id: "first-aid",
-    name: "First Aid Center",
-    image: "https://images.unsplash.com/photo-1579753736502-0e98031e428c?w=400&h=300&fit=crop",
-    description: "Wheelchairs, examination tables, and medical supplies.",
-    productCount: allProducts.filter((p) => p.category === "First Aid Center").length,
-  },
-  {
-    id: "eye-wash-shower",
-    name: "SS Eye Wash Shower",
-    image: "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&h=300&fit=crop",
-    description: "Emergency eye wash and shower stations.",
-    productCount: allProducts.filter((p) => p.category === "SS Eye Wash Shower").length,
-  },
-  {
-    id: "gas-detector",
-    name: "Online Gas Detector",
-    image: "https://images.unsplash.com/photo-1581092921461-eab62e97a2aa?w=400&h=300&fit=crop",
-    description: "Fixed and portable gas detection systems.",
-    productCount: allProducts.filter((p) => p.category === "Online Gas Detector").length,
-  },
-  {
-    id: "industrial-fans",
-    name: "Industrial Fan Wireness",
-    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop",
-    description: "High-efficiency industrial fans and safety covers.",
-    productCount: allProducts.filter((p) => p.category === "Industrial Fan Wireness").length,
   },
 ];
 
