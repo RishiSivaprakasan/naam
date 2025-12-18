@@ -1,0 +1,1319 @@
+[
+    {
+        "id": "1",
+        "name": "NAAM-DL-Ramp MAT",
+        "price": 1499.99,
+        "description": "Ramp Mats are Anti-slip rubber mats with a raised circular surface.",
+        "image": "/images/products/mat/mat1.jpg",
+        "category": "Industrial Mats",
+        "rating": 4.6,
+        "features": [
+            "DRH 110 J",
+            "90 x 150 cm",
+            "16 mm"
+        ],
+        "specifications": [
+            "Material: Heavy-Duty Rubber",
+            "Dimensions: 90 x 150 cm",
+            "Thickness: 16 mm",
+            "Surface: Raised circular anti-slip design"
+        ],
+        "additionalDetails": [
+            "Material: Heavy-Duty Rubber",
+            "Dimensions: 90 x 150 cm",
+            "Thickness: 16 mm",
+            "Surface: Raised circular anti-slip design",
+            "Warranty: 1 Year Limited"
+        ],
+        "featured": true,
+        "fullDescription": "The NAAM-DL-Ramp MAT is a durable and anti-slip mat designed for enhanced safety and stability. Its raised circular surface provides excellent traction, reducing the risk of slips and falls in both residential and commercial settings. Key Specifications: Dimensions: 90 x 150 cm; Thickness: 16 mm; Surface: Raised circular anti-slip design; Material: Heavy-duty rubber."
+    },
+    {
+        "id": "2",
+        "name": "NAAM-DL-Scraper Mat",
+        "price": 1499.99,
+        "description": "Scraper Entrance Mats are designed to stop mud and larger particles of dirt from being tracked inside.",
+        "image": "/images/products/mat/mat2.jfif",
+        "category": "Industrial Mats",
+        "rating": 4.6,
+        "features": [
+            "DRS 684 J",
+            "87 x 154 cm",
+            "9 mm"
+        ],
+        "specifications": [
+            "Material: Heavy-Duty Rubber",
+            "Dimensions: 87 x 154 cm",
+            "Thickness: 9 mm",
+            "Surface: Scraper design for dirt and debris removal"
+        ],
+        "additionalDetails": [
+            "Material: Heavy-Duty Rubber",
+            "Dimensions: 87 x 154 cm",
+            "Thickness: 9 mm",
+            "Surface: Scraper design for dirt and debris removal",
+            "Warranty: 1 Year Limited"
+        ],
+        "featured": true,
+        "fullDescription": "The NAAM-DL-Scraper Mat effectively traps dirt, mud, and debris, ensuring clean and tidy interiors. Key Specifications: Dimensions: 87 x 154 cm; Thickness: 9 mm; Function: Dirt-scraping surface; Material: Durable rubber."
+    },
+    {
+        "id": "3",
+        "name": "NAAM-DL-Ridge Scraper Mat",
+        "price": 1499.99,
+        "description": "Scraper Entrance Mats are designed to stop mud and larger particles of dirt from being tracked inside. Easy to clean with a hose or brush.",
+        "image": "/images/products/mat/mat3.jpg",
+        "category": "Industrial Mats",
+        "rating": 4.6,
+        "features": [
+            "DRS 631 C",
+            "90 x 150 cm",
+            "8 mm"
+        ],
+        "specifications": [
+            "Material: Heavy-Duty Rubber",
+            "Dimensions: 90 x 150 cm",
+            "Thickness: 8 mm",
+            "Design: Ridge scraper design"
+        ],
+        "additionalDetails": [
+            "Material: Heavy-Duty Rubber",
+            "Dimensions: 90 x 150 cm",
+            "Thickness: 8 mm",
+            "Design: Ridge scraper design for dirt and debris removal",
+            "Warranty: 1 Year Limited"
+        ],
+        "featured": true,
+        "fullDescription": "The NAAM-DL-Ridge Scraper Mat features a ridge-like design to trap and remove mud, dirt, and debris from footwear. Key Specifications: Dimensions: 90 x 150 cm; Thickness: 8 mm; Function: Ridge scraper design; Material: Sturdy rubber construction."
+    },
+    {
+        "id": "4",
+        "name": "NAAM-DL-Tiny Octagon Mat",
+        "price": 1499.99,
+        "description": "Excellent scraper qualities coupled with superior anti-slip properties, suitable for high foot traffic areas and wet surfaces.",
+        "image": "/images/products/mat/mat4.jpg",
+        "category": "Industrial Mats",
+        "rating": 4.6,
+        "features": [
+            "DRH 124 B",
+            "100 x 150 cm",
+            "13 mm"
+        ],
+        "specifications": [
+            "Material: Heavy-Duty Rubber",
+            "Dimensions: 100 x 150 cm",
+            "Thickness: 13 mm",
+            "Pattern: Octagonal anti-slip design"
+        ],
+        "additionalDetails": [
+            "Material: Heavy-Duty Rubber",
+            "Dimensions: 100 x 150 cm",
+            "Thickness: 13 mm",
+            "Pattern: Octagonal anti-slip design",
+            "Warranty: 1 Year Limited"
+        ],
+        "fullDescription": "The NAAM-DL-Tiny Octagon Mat offers superior anti-slip properties and efficient scraping action. Key Specifications: Dimensions: 100 x 150 cm; Thickness: 13 mm; Function: Anti-slip and scraper design; Material: High-quality rubber."
+    },
+    {
+        "id": "5",
+        "name": "NAAM-DL-Waves Mat",
+        "price": 1499.99,
+        "description": "The Rubber Waves Mat is ideal for workstations, kitchens, and areas prone to oil and debris. It features slots for debris to fall through, ensuring a clean workspace.",
+        "image": "/images/products/mat/mat5.webp",
+        "category": "Industrial Mats",
+        "rating": 4.6,
+        "features": [
+            "DRH 123",
+            "90 x 150 cm",
+            "12 mm"
+        ],
+        "specifications": [
+            "Material: Tough rubber construction",
+            "Dimensions: 90 x 150 cm",
+            "Thickness: 12 mm",
+            "Design: Wave pattern with slots for debris"
+        ],
+        "additionalDetails": [
+            "Material: Heavy-Duty Rubber",
+            "Dimensions: 90 x 150 cm",
+            "Thickness: 12 mm",
+            "Design: Wave pattern for enhanced debris management",
+            "Warranty: 1 Year Limited"
+        ],
+        "fullDescription": "The NAAM-DL-Waves Mat is a heavy-duty industrial mat with a wave design to trap debris and enhance comfort. Key Specifications: Dimensions: 90 x 150 cm; Thickness: 12 mm."
+    },
+    {
+        "id": "6",
+        "name": "NAAM-DL-Bubble Roll Mat",
+        "price": 1499.99,
+        "description": "Bubble Roll Mats are comfortable anti-fatigue mats with a cushioned surface, ideal for reducing strain during long standing hours.",
+        "image": "/images/products/mat/mat6.jpg",
+        "category": "Industrial Mats",
+        "rating": 4.6,
+        "features": [
+            "DRH 785 G",
+            "90 x 120 cm",
+            "12 mm"
+        ],
+        "specifications": [
+            "Material: Heavy-duty rubber with a bubble surface",
+            "Dimensions: 90 x 120 cm",
+            "Thickness: 12 mm",
+            "Surface: Cushioned bubble design"
+        ],
+        "additionalDetails": [
+            "Material: Heavy-Duty Rubber",
+            "Dimensions: 90 x 120 cm",
+            "Thickness: 12 mm",
+            "Surface: Cushioned bubble design for anti-fatigue support",
+            "Warranty: 1 Year Limited"
+        ],
+        "featured": true,
+        "fullDescription": "The NAAM-DL-Bubble Roll Mat is designed for maximum comfort and support, especially for areas where prolonged standing is required. Key Specifications: Dimensions: 90 x 120 cm; Thickness: 12 mm."
+    },
+    {
+        "id": "7",
+        "name": "ES83AC Auto Soap Dispenser",
+        "price": 1999.99,
+        "description": "The ES83AC Auto Soap Dispenser ensures touch-free, hygienic soap dispensing with a sleek, modern design.",
+        "image": "/images/products/hyg/hyg1.webp",
+        "category": "Hygiene Products",
+        "rating": 4.7,
+        "features": [
+            "Touch-free use",
+            "Modern look",
+            "Easy to refill",
+            "Battery powered"
+        ],
+        "specifications": [
+            "Sensor-activated dispensing",
+            "Compact and elegant design",
+            "Runs on standard batteries",
+            "Adjustable soap volume control"
+        ],
+        "additionalDetails": [
+            "Battery Type: 4x AA Batteries (Not Included)",
+            "Dispensing Mechanism: Infrared Sensor",
+            "Material: High-Quality ABS Plastic",
+            "Warranty: 1 Year Limited"
+        ],
+        "featured": true,
+        "fullDescription": "The ES83AC Auto Soap Dispenser is a cutting-edge hygiene solution designed for modern homes and businesses. Sensor-activated dispensing, compact design, runs on batteries."
+    },
+    {
+        "id": "8",
+        "name": "ESM3 Shoe Shining Machiner",
+        "price": 1999.99,
+        "description": "The ESM3 provides a quick, automatic shine with soft brushes. Its compact design makes it easy to use anywhere.",
+        "image": "/images/products/hyg/hyg2.jpg",
+        "category": "Hygiene Products",
+        "rating": 4.7,
+        "features": [
+            "Automatic shine",
+            "Soft brushes",
+            "Compact design",
+            "Easy to use"
+        ],
+        "specifications": [
+            "Advanced automatic polishing mechanism",
+            "Multiple brush types",
+            "Compact and portable design",
+            "User-friendly interface"
+        ],
+        "additionalDetails": [
+            "Power Supply: 220V AC / 50Hz",
+            "Brush Material: High-Quality Soft Synthetic Fibers",
+            "Warranty: 2 Years Limited Manufacturer Warranty"
+        ],
+        "fullDescription": "The ESM3 Shoe Shining Machiner provides professional-level shoe polishing with minimal effort. Compact and portable."
+    },
+    {
+        "id": "9",
+        "name": "Insect Killer With Glue Boards",
+        "price": 399.99,
+        "description": "Manufacturer of a wide range of products which include insect killer with glue board, glue pad fly catcher machine, glue board fly catcher machine-linnea fl warrior 30, linnea glue board fly catcher machine, glue board fly catcher machine - linnea fl warrior 45 and linnea glue board fly trap machine.",
+        "image": "/images/products/hyg/hyg3.webp",
+        "category": "Hygiene Products",
+        "rating": 4.9,
+        "features": [
+            "Traps insects fast",
+            "Safe and chemical-free",
+            "Easy to replace boards",
+            "Works quietly"
+        ],
+        "specifications": [
+            "Advanced glue board technology",
+            "No harmful chemicals",
+            "Silent operation",
+            "Easy maintenance"
+        ],
+        "additionalDetails": [
+            "Board Material: High-Adhesive Non-Toxic Glue",
+            "Coverage Area: Up to 500 sq. ft.",
+            "Mounting Options: Wall-mounted or Freestanding",
+            "Warranty: 1 Year Limited"
+        ],
+        "featured": true,
+        "fullDescription": "The Insect Killer With Glue Boards is an innovative, non-toxic solution for effective pest control. Designed for residential and commercial spaces."
+    },
+    {
+        "id": "10",
+        "name": "Portable Foam Equipments",
+        "price": 1199.99,
+        "description": "Portable Foam Equipment offers quick fire control with lightweight, easy-to-deploy design.",
+        "image": "/images/products/safety/safety1.png",
+        "category": "Fire Safety",
+        "rating": 4.8,
+        "features": [
+            "Lightweight design",
+            "Fast foam output",
+            "Easy to carry",
+            "For fire control"
+        ],
+        "specifications": [
+            "Rapid foam generation technology",
+            "Compact and ergonomic design",
+            "Suitable for multiple fire classes",
+            "Environmentally friendly foam composition"
+        ],
+        "additionalDetails": [
+            "Foam Capacity: 6 Liters",
+            "Operational Temperature Range: -10°C to 50°C",
+            "Warranty: 3 Years Limited Manufacturer Warranty"
+        ],
+        "fullDescription": "The Portable Foam Equipment represents cutting-edge firefighting technology, designed for rapid and efficient fire suppression in various environments."
+    },
+    {
+        "id": "11",
+        "name": "Branchpipes",
+        "price": 1199.99,
+        "description": "Branchpipes provide precise control and direction of water or foam flow for effective firefighting.",
+        "image": "/images/products/safety/safety2.jpg",
+        "category": "Fire Safety",
+        "rating": 4.8,
+        "features": [
+            "Controls water flow",
+            "Strong material",
+            "Easy to hold",
+            "Fits many hoses"
+        ],
+        "specifications": [
+            "Precise flow rate management",
+            "Robust and corrosion-resistant construction",
+            "Multiple nozzle settings",
+            "Ergonomic grip design"
+        ],
+        "additionalDetails": [
+            "Material: Marine-Grade Stainless Steel",
+            "Length Options: 500mm, 750mm, 1000mm",
+            "Warranty: 5 Years Limited Manufacturer Warranty"
+        ],
+        "fullDescription": "Branchpipes are precision-engineered firefighting tools designed to provide exceptional water and foam flow control."
+    },
+    {
+        "id": "12",
+        "name": "Mobile Bin",
+        "price": 129.99,
+        "description": "A versatile and portable storage solution designed for organizing tools, equipment, and accessories in industrial and commercial settings. Ideal for easy transport and accessibility.",
+        "image": "/images/products/dust/dust1.webp",
+        "category": "Waste Management",
+        "rating": 4.7,
+        "features": [
+            "Capacity options: 650 ltr and 1100 ltr",
+            "Sturdy caster wheels",
+            "Strong lid"
+        ],
+        "specifications": [
+            "Material: High-strength plastic or metal",
+            "Wheels: Smooth-rolling and sturdy",
+            "Locking Mechanism: Secure lockable lid"
+        ],
+        "additionalDetails": [
+            "Material: Durable plastic or metal construction",
+            "Wheels: Smooth-rolling and sturdy wheels",
+            "Warranty: 1 Year Limited"
+        ],
+        "fullDescription": "The Mobile Bin is a practical storage solution for professionals and industries requiring portable and organized storage."
+    },
+    {
+        "id": "13",
+        "name": "Metal Detector",
+        "price": 1499.99,
+        "description": "The Metal Detector quickly finds metal objects with high precision. It's lightweight and easy to use for various applications.",
+        "image": "/images/products/auto/auto1.jpg",
+        "category": "Automation",
+        "rating": 4.6,
+        "features": [
+            "High accuracy",
+            "Lightweight design",
+            "Adjustable sensitivity",
+            "Easy to use"
+        ],
+        "specifications": [
+            "Precision electronic scanning",
+            "Multiple detection modes",
+            "Digital display with real-time feedback",
+            "Battery-efficient operation"
+        ],
+        "additionalDetails": [
+            "Detection Depth: Up to 30 cm",
+            "Frequency: 7.2 kHz",
+            "Battery Life: 12-15 hours",
+            "Warranty: 1 Years Limited Manufacturer Warranty"
+        ],
+        "fullDescription": "Our advanced Metal Detector represents cutting-edge detection technology, designed for professional and recreational use across multiple environments."
+    },
+    {
+        "id": "14",
+        "name": "FRP-Trio",
+        "price": 1499.99,
+        "description": "The FRP-Trio is a durable and lightweight solution designed for various industrial applications. It offers excellent resistance and performance in challenging environments.",
+        "image": "/images/products/hyg/hyg4.webp",
+        "category": "Hygiene Products",
+        "rating": 4.6,
+        "features": [
+            "Durable construction",
+            "Lightweight design",
+            "Corrosion-resistant",
+            "High-performance"
+        ],
+        "specifications": [
+            "Advanced composite material technology",
+            "Superior strength-to-weight ratio",
+            "Exceptional chemical resistance"
+        ],
+        "additionalDetails": [
+            "Material Composition: Fiberglass Reinforced Plastic",
+            "Tensile Strength: 250-300 MPa",
+            "Warranty: 10 Years Limited Manufacturer Warranty"
+        ],
+        "fullDescription": "The FRP-Trio represents an advanced Fiberglass Reinforced Plastic (FRP) solution, engineered to deliver exceptional performance in demanding industrial environments."
+    },
+    {
+        "id": "15",
+        "name": "FRP Single Side Self Supporting Ladder",
+        "price": 1499.99,
+        "description": "The FRP Single Side Self Supporting Ladder is lightweight and sturdy, offering stability for safe and easy access. Its non-conductive material makes it ideal for electrical work.",
+        "image": "/images/products/lad/lad1.jpg",
+        "category": "Safety Ladders",
+        "rating": 4.6,
+        "features": [
+            "Lightweight design",
+            "Self-supporting structure",
+            "Non-conductive material",
+            "Durable and stable"
+        ],
+        "specifications": [
+            "Advanced non-conductive FRP construction",
+            "Step Configuration: 2-6 Step Options Available",
+            "Maximum Load Capacity: 150 kg"
+        ],
+        "additionalDetails": [
+            "Material: 100% Fiberglass Reinforced Plastic",
+            "Electrical Insulation: Up to 35kV",
+            "Warranty: 5 Years Limited Manufacturer Warranty"
+        ],
+        "fullDescription": "The FRP Single Side Self Supporting Ladder is an advanced access solution engineered for maximum safety and performance."
+    },
+    {
+        "id": "16",
+        "name": "FRP (Fiberglass) Wall Support Extension Ladder",
+        "price": 1499.99,
+        "description": "The FRP Wall Support Extension Ladder offers enhanced safety and stability with a fiberglass frame, ideal for reaching high places with ease and support.",
+        "image": "/images/products/lad/lad2.png",
+        "category": "Safety Ladders",
+        "rating": 4.6,
+        "features": [
+            "Fiberglass construction",
+            "Wall support for stability",
+            "Lightweight and durable",
+            "Ideal for high-reach tasks"
+        ],
+        "specifications": [
+            "Advanced fiberglass reinforced construction",
+            "Integrated wall support mechanism",
+            "Multiple length configurations"
+        ],
+        "additionalDetails": [
+            "Material: High-Grade Fiberglass Reinforced Plastic",
+            "Maximum Load Capacity: 175 kg",
+            "Warranty: 7 Years Limited Manufacturer Warranty"
+        ],
+        "fullDescription": "The FRP Wall Support Extension Ladder is a premium access solution designed for professional contractors, maintenance teams, and industrial applications."
+    },
+    {
+        "id": "17",
+        "name": "FIRESSENSE – Direct Low Pressure System",
+        "price": 1499.99,
+        "description": "FIRESSENSE is a low-pressure system for fast and efficient fire control with less water.",
+        "image": "/images/products/safety/safety3.jpg",
+        "category": "Fire Safety",
+        "rating": 4.6,
+        "features": [
+            "Low pressure",
+            "Fast fire control",
+            "Less water use",
+            "Quick response"
+        ],
+        "specifications": [
+            "Advanced low-pressure fire suppression technology",
+            "Minimal water consumption",
+            "Rapid response and deployment"
+        ],
+        "additionalDetails": [
+            "Operational Pressure: 4-6 Bar",
+            "Water Consumption: 60% Less than Traditional Systems",
+            "Warranty: 3 Years Comprehensive Manufacturer Warranty"
+        ],
+        "fullDescription": "The FIRESSENSE Direct Low Pressure System represents next-generation firefighting technology, engineered to provide rapid, efficient, and environmentally conscious fire suppression."
+    },
+    {
+        "id": "18",
+        "name": "Lockout Tagout",
+        "price": 1499.99,
+        "description": "Lockout Tagout is a safety system designed to prevent accidental machine startup during maintenance or servicing.",
+        "image": "/images/products/lock/lock1.webp",
+        "category": "Lockout Tagout",
+        "rating": 4.6,
+        "features": [
+            "Prevents accidental machine startup",
+            "Ensures worker safety",
+            "Compliance with safety standards",
+            "Easy to apply and remove"
+        ],
+        "specifications": [
+            "Function: Prevents accidental machine startup",
+            "Safety: Ensures worker protection during maintenance",
+            "Compliance: Meets industry safety standards"
+        ],
+        "additionalDetails": [
+            "Function: Prevents accidental machine startup",
+            "Warranty: 1 Year Limited"
+        ],
+        "fullDescription": "The Lockout Tagout system is a crucial safety measure that prevents accidental machine startup during maintenance or servicing."
+    },
+    {
+        "id": "19",
+        "name": "LOTO Kit",
+        "price": 1499.99,
+        "description": "LOTO Kit is a comprehensive set of tools and devices used to implement effective lockout tagout procedures for workplace safety.",
+        "image": "/images/products/lock/lock2.webp",
+        "category": "Lockout Tagout",
+        "rating": 4.6,
+        "features": [
+            "Comprehensive lockout tools and devices",
+            "Ensures safe maintenance and servicing",
+            "Portable and easy to carry",
+            "Supports compliance with safety regulations"
+        ],
+        "specifications": [
+            "Components: Comprehensive set of lockout tools and devices",
+            "Function: Ensures safe maintenance and servicing",
+            "Portability: Portable and easy to carry"
+        ],
+        "additionalDetails": [
+            "Components: Full set of lockout tools and devices",
+            "Warranty: 1 Year Limited"
+        ],
+        "fullDescription": "The LOTO Kit is a complete set of lockout tools and devices that enables the safe isolation of energy sources during maintenance and servicing."
+    },
+    {
+        "id": "20",
+        "name": "Automatic Boom Barrier",
+        "price": 1499.99,
+        "description": "AC Automatic Boom Barrier is a motorized gate system designed to control vehicle access with automated opening and closing functionality.",
+        "image": "/images/products/auto/auto2.avif",
+        "category": "Automation",
+        "rating": 4.6,
+        "features": [
+            "Automated vehicle access control",
+            "Smooth and quick operation",
+            "Durable and weather-resistant design",
+            "Supports remote control and sensor integration"
+        ],
+        "specifications": [
+            "Operation: Automated vehicle access control",
+            "Design: Weather-resistant and durable materials",
+            "Integration: Remote control and sensor compatibility"
+        ],
+        "additionalDetails": [
+            "Operation: Automated vehicle access control system",
+            "Warranty: 1 Year Limited"
+        ],
+        "fullDescription": "The AC Automatic Boom Barrier is a motorized access control system designed to manage vehicle entry and exit points."
+    },
+    {
+        "id": "21",
+        "name": "Comfort Plus Wheelchair",
+        "price": 299.99,
+        "description": "The Comfort Plus Wheelchair is a lightweight, foldable mobility aid designed for ease of use, comfort, and portability.",
+        "image": "/images/products/aid/aid1.png",
+        "category": "First Aid Center",
+        "rating": 4.8,
+        "features": [
+            "Lightweight and foldable design",
+            "Ergonomic cushioned seat and backrest",
+            "Durable steel frame",
+            "Smooth-rolling wheels with locking brakes",
+            "Adjustable footrests and armrests"
+        ],
+        "specifications": [
+            "Design: Lightweight and foldable",
+            "Frame: Durable steel construction",
+            "Mobility: Smooth-rolling wheels with secure locking brakes"
+        ],
+        "additionalDetails": [
+            "Weight Capacity: Supports up to 300 lbs",
+            "Frame Material: Heavy-duty steel",
+            "Warranty: 1 Year Limited"
+        ],
+        "fullDescription": "The Comfort Plus Wheelchair is a lightweight and portable mobility aid designed for enhanced comfort and ease of use."
+    },
+    {
+        "id": "22",
+        "name": "Examination Table",
+        "price": 1499.99,
+        "description": "Professional examination table for medical use with adjustable features and durable construction.",
+        "image": "/images/products/aid/aid2.png",
+        "category": "First Aid Center",
+        "rating": 4.6,
+        "features": [
+            "Adjustable headrest and backrest",
+            "Durable and hygienic upholstery",
+            "Sturdy steel frame",
+            "Easy to clean and maintain"
+        ],
+        "specifications": [
+            "Operation: Manual or electric adjustment options",
+            "Functionality: Multi-section adjustable surface"
+        ],
+        "additionalDetails": [
+            "Operation: Manual or electric adjustment options",
+            "Warranty: 1 Year Limited"
+        ],
+        "fullDescription": "The Examination Table is designed for medical, clinical, and first aid environments, offering a comfortable and stable surface for patient examination."
+    },
+    {
+        "id": "23",
+        "name": "Bed Side Locker",
+        "price": 149.99,
+        "description": "The Bed Side Locker is a compact and durable storage unit designed for hospitals and clinics, providing convenient access to personal belongings and medical supplies.",
+        "image": "/images/products/aid/aid3.jfif",
+        "category": "First Aid Center",
+        "rating": 4.7,
+        "features": [
+            "Compact and space-saving design",
+            "Durable stainless-steel frame with anti-rust coating",
+            "Spacious drawer and cabinet",
+            "Smooth-rolling wheels"
+        ],
+        "specifications": [
+            "Material: Stainless-steel frame with anti-rust coating",
+            "Storage: One drawer and a cabinet"
+        ],
+        "additionalDetails": [
+            "Material: Stainless-steel frame with anti-rust coating",
+            "Warranty: 1 Year Limited"
+        ],
+        "fullDescription": "The Bed Side Locker is a versatile and durable storage solution designed for hospitals, clinics, and healthcare facilities."
+    },
+    {
+        "id": "24",
+        "name": "Two Wheeler Bin",
+        "price": 1499.99,
+        "description": "The Two Wheeler Bin is designed to provide effortless waste collection and transport with a robust, mobile design.",
+        "image": "/images/products/dust/dust2.png",
+        "category": "Waste Management",
+        "rating": 4.6,
+        "features": [
+            "Meant for outdoor use",
+            "Compliant with EN840-5 standards",
+            "Can be picked with waste collection trucks",
+            "Strong, durable material"
+        ],
+        "specifications": [
+            "Material: High-strength, weather-resistant plastic",
+            "Mobility: Smooth-rolling wheels for easy movement",
+            "Sizes: Available in multiple size options"
+        ],
+        "additionalDetails": [
+            "Material: High-strength, weather-resistant plastic",
+            "Warranty: 1 Year Limited"
+        ],
+        "fullDescription": "The Two Wheeler Bin is a reliable solution for outdoor waste management. Designed with strength and ease of use in mind, this bin is perfect for both residential and commercial waste disposal."
+    },
+    {
+        "id": "25",
+        "name": "Bio Medical Waste Bin (Sets)",
+        "price": 1499.99,
+        "description": "Bio Medical Waste Bins offer color-coded segregation for safe handling of hazardous medical waste with a durable, mobile design.",
+        "image": "/images/products/dust/dust3.jpg",
+        "category": "Waste Management",
+        "rating": 4.6,
+        "features": [
+            "Strong material",
+            "Easy to move",
+            "Different sizes",
+            "Secure lid",
+            "Color-coded for segregation"
+        ],
+        "specifications": [
+            "Material: Durable, chemical-resistant, and high-strength material",
+            "Segregation: Multiple bins for effective waste sorting"
+        ],
+        "additionalDetails": [
+            "Material: High-quality, chemical-resistant plastic or stainless steel",
+            "Warranty: 1 Year Limited"
+        ],
+        "fullDescription": "The Bio Medical Waste Bin (Sets) is a complete waste management solution designed for healthcare, medical, and laboratory environments."
+    },
+    {
+        "id": "26",
+        "name": "Hand Held Metal Detector",
+        "price": 79.99,
+        "description": "The Hand Held Metal Detector is a portable security device designed for quick and accurate detection of metallic objects.",
+        "image": "/images/products/auto/auto3.jpg",
+        "category": "Automation",
+        "rating": 4.5,
+        "features": [
+            "Lightweight and ergonomic design",
+            "High sensitivity",
+            "Adjustable sensitivity levels",
+            "Audio and vibration alerts"
+        ],
+        "specifications": [
+            "Design: Lightweight and ergonomic",
+            "Sensitivity: Adjustable levels for high precision",
+            "Alerts: Audio and vibration modes"
+        ],
+        "additionalDetails": [
+            "Weight: Lightweight design",
+            "Warranty: 1 Year Limited"
+        ],
+        "fullDescription": "The Hand Held Metal Detector is a compact and highly sensitive security device designed for detecting metallic objects quickly and accurately."
+    },
+    {
+        "id": "27",
+        "name": "FCG Flameproof Lights",
+        "price": 1499.99,
+        "description": "FCG Flameproof Lights are specialized lighting solutions designed to operate safely in hazardous environments.",
+        "image": "/images/products/light/light1.jpg",
+        "category": "Lighting",
+        "rating": 4.6,
+        "features": [
+            "Flameproof design",
+            "High durability",
+            "Energy-efficient lighting",
+            "Compliant with safety standards"
+        ],
+        "specifications": [
+            "Design: Flameproof construction for hazardous environments",
+            "Durability: Impact-resistant and weatherproof design"
+        ],
+        "additionalDetails": [
+            "Material: Heavy-duty flameproof construction",
+            "Warranty: 1 Year Limited"
+        ],
+        "fullDescription": "The FCG Flameproof Lights are engineered to provide safe and efficient lighting in hazardous environments where flammable gases or dust are present."
+    },
+    {
+        "id": "28",
+        "name": "Non-sparking Tools",
+        "price": 1499.99,
+        "description": "Non-Sparking Tools are specialized tools and equipment designed to operate safely in explosive or flammable environments, preventing the risk of ignition.",
+        "image": "/images/products/tool/tool1.avif",
+        "category": "Safety Tools",
+        "rating": 4.6,
+        "features": [
+            "Safe for use in explosive environments",
+            "Prevents spark generation",
+            "Durable and corrosion-resistant"
+        ],
+        "specifications": [
+            "Design: Non-sparking, non-magnetic, and corrosion-resistant construction",
+            "Material: Non-ferrous alloys such as copper, brass, or bronze"
+        ],
+        "additionalDetails": [
+            "Material: Non-ferrous metal alloy",
+            "Warranty: 1 Year Limited"
+        ],
+        "fullDescription": "Non-sparking tools are essential safety products used in environments where there is a risk of explosion or fire."
+    },
+    {
+        "id": "29",
+        "name": "Safety SS 01",
+        "price": 1499.99,
+        "description": "Safety SS 01 is a personal protective equipment (PPE) designed to ensure worker safety by providing protection against workplace hazards.",
+        "image": "/images/products/ss/ss1.jpg",
+        "category": "Lighting",
+        "rating": 4.6,
+        "features": [
+            "Enhanced protection",
+            "Lightweight and comfortable design",
+            "Durable materials",
+            "Complies with safety standards"
+        ],
+        "specifications": [
+            "Material: High-grade impact-resistant material",
+            "Design: Lightweight and ergonomic"
+        ],
+        "additionalDetails": [
+            "Material: High-grade impact-resistant material",
+            "Warranty: 1 Year Limited"
+        ],
+        "fullDescription": "Safety SS 01 is a high-quality Personal Protective Equipment (PPE) designed to safeguard workers against workplace hazards."
+    },
+    {
+        "id": "30",
+        "name": "Safety SS 02",
+        "price": 1499.99,
+        "description": "Safety SS 02 is a durable and robust industrial safety helmet designed to protect workers from head injuries in hazardous work environments.",
+        "image": "/images/products/ss/ss2.jpg",
+        "category": "Lighting",
+        "rating": 4.6,
+        "features": [
+            "High-impact resistance",
+            "Lightweight and comfortable fit",
+            "Adjustable headband",
+            "Meets industrial standards"
+        ],
+        "specifications": [
+            "Material: High-density impact-resistant material",
+            "Comfort: Lightweight design with padded adjustable headband"
+        ],
+        "additionalDetails": [
+            "Material: High-density impact-resistant material",
+            "Warranty: 1 Year Limited"
+        ],
+        "fullDescription": "The Safety SS 02 is a durable and robust industrial safety helmet, specifically crafted to protect workers from head injuries in hazardous work environments."
+    },
+    {
+        "id": "31",
+        "name": "FT 31 Flameproof",
+        "price": 349.99,
+        "description": "The FT 31 Flameproof is a highly durable and explosion-proof device designed for hazardous environments, ensuring safety and reliability in industrial operations.",
+        "image": "/images/products/light/light2.jfif",
+        "category": "Lighting",
+        "rating": 4.7,
+        "features": [
+            "Explosion-proof design",
+            "High-strength housing",
+            "Reliable under extreme conditions",
+            "Easy installation"
+        ],
+        "specifications": [
+            "Design: Explosion-proof and corrosion-resistant",
+            "Material: High-strength housing"
+        ],
+        "additionalDetails": [
+            "Material: Corrosion-resistant, heavy-duty housing",
+            "Warranty: 1 Year Limited"
+        ],
+        "fullDescription": "The FT 31 Flameproof is a robust and explosion-proof device engineered for safe operation in hazardous and flammable environments."
+    },
+    {
+        "id": "32",
+        "name": "Emergency Lighting System",
+        "price": 199.99,
+        "description": "The Emergency Lighting System is a reliable backup lighting solution designed to provide illumination during power outages, ensuring safety and visibility.",
+        "image": "/images/products/ss/ss3.jpg",
+        "category": "Lighting",
+        "rating": 4.8,
+        "features": [
+            "Automatic activation",
+            "Bright LED lights",
+            "Rechargeable battery",
+            "Compact design"
+        ],
+        "specifications": [
+            "Activation: Automatic operation during power outages",
+            "Lighting: Bright and energy-efficient LED lights",
+            "Battery: Rechargeable battery"
+        ],
+        "additionalDetails": [
+            "Battery: Rechargeable with extended backup duration",
+            "Warranty: 1 Year Limited"
+        ],
+        "fullDescription": "The Emergency Lighting System is a dependable and energy-efficient lighting solution designed to activate automatically during power failures."
+    },
+    {
+        "id": "33",
+        "name": "Emergency Lighting System 2",
+        "price": 199.99,
+        "description": "The Emergency Lighting System is a reliable backup lighting solution designed to provide illumination during power outages, ensuring safety and visibility.",
+        "image": "/images/products/ss/ss4.jpg",
+        "category": "Lighting",
+        "rating": 4.8,
+        "features": [
+            "Automatic activation",
+            "Bright LED lights",
+            "Rechargeable battery",
+            "Compact design"
+        ],
+        "specifications": [
+            "Activation: Automatic operation during power outages",
+            "Lighting: Bright LED lights",
+            "Battery: Rechargeable battery"
+        ],
+        "additionalDetails": [
+            "Battery: Rechargeable with extended backup duration",
+            "Warranty: 1 Year Limited"
+        ],
+        "fullDescription": "The Emergency Lighting System is a dependable and energy-efficient lighting solution."
+    },
+    {
+        "id": "34",
+        "name": "SS Eye Wash Shower 1",
+        "price": 299.99,
+        "description": "The SS Eye Wash Shower is a durable and reliable emergency safety equipment designed to provide immediate flushing of eyes and body in case of exposure to hazardous substances.",
+        "image": "/images/products/eye/eye1.webp",
+        "category": "SS Eye Wash Shower",
+        "rating": 4.7,
+        "features": [
+            "Stainless steel construction",
+            "Dual-function design",
+            "Quick activation",
+            "Adjustable flow regulators"
+        ],
+        "specifications": [
+            "Material: Stainless steel",
+            "Functionality: Dual-purpose design",
+            "Activation: Quick-action lever or foot pedal"
+        ],
+        "additionalDetails": [
+            "Material: High-grade stainless steel construction",
+            "Warranty: 1 Year Limited"
+        ],
+        "fullDescription": "The SS Eye Wash Shower is a robust and essential safety solution designed for industrial and laboratory environments."
+    },
+    {
+        "id": "35",
+        "name": "SS Eye Wash Shower 2",
+        "price": 299.99,
+        "description": "The SS Eye Wash Shower is a durable and reliable emergency safety equipment designed to provide immediate flushing of eyes and body in case of exposure to hazardous substances.",
+        "image": "/images/products/eye/eye2.jfif",
+        "category": "SS Eye Wash Shower",
+        "rating": 4.7,
+        "features": [
+            "Stainless steel construction",
+            "Dual-function design",
+            "Quick activation",
+            "Adjustable flow regulators"
+        ],
+        "specifications": [
+            "Material: Stainless steel",
+            "Functionality: Dual-purpose design"
+        ],
+        "additionalDetails": [
+            "Material: High-grade stainless steel construction",
+            "Warranty: 1 Year Limited"
+        ],
+        "fullDescription": "The SS Eye Wash Shower is a robust and essential safety solution."
+    },
+    {
+        "id": "36",
+        "name": "SS Eye Wash Shower 3",
+        "price": 299.99,
+        "description": "The SS Eye Wash Shower is a durable and reliable emergency safety equipment designed to provide immediate flushing of eyes and body in case of exposure to hazardous substances.",
+        "image": "/images/products/eye/eye3.jfif",
+        "category": "SS Eye Wash Shower",
+        "rating": 4.7,
+        "features": [
+            "Stainless steel construction",
+            "Dual-function design",
+            "Quick activation",
+            "Adjustable flow regulators"
+        ],
+        "specifications": [
+            "Material: Stainless steel",
+            "Functionality: Dual-purpose design"
+        ],
+        "additionalDetails": [
+            "Material: High-grade stainless steel construction",
+            "Warranty: 1 Year Limited"
+        ],
+        "fullDescription": "The SS Eye Wash Shower is a robust and essential safety solution."
+    },
+    {
+        "id": "37",
+        "name": "Stainless Steel Eye Wash Foot",
+        "price": 299.99,
+        "description": "Stainless Steel Eye Wash Foot is a durable and reliable emergency safety equipment designed to provide immediate flushing of eyes and body in case of exposure to hazardous substances.",
+        "image": "/images/products/eye/eye4.jfif",
+        "category": "SS Eye Wash Shower",
+        "rating": 4.7,
+        "features": [
+            "Stainless steel construction",
+            "Dual-function design",
+            "Quick activation",
+            "Adjustable flow regulators"
+        ],
+        "specifications": [
+            "Material: stainless steel",
+            "Functionality: dual-purpose"
+        ],
+        "additionalDetails": [
+            "Material: High-grade stainless steel construction",
+            "Warranty: 1 Year Limited"
+        ],
+        "fullDescription": "Stainless Steel Eye Wash Foot provides immediate relief by flushing hazardous substances from the eyes and body."
+    },
+    {
+        "id": "38",
+        "name": "Online Gas Detector",
+        "price": 399.99,
+        "description": "The Online Gas Detector is an advanced safety device designed to continuously monitor and detect hazardous gases in real-time.",
+        "image": "/images/products/gas/gas1.webp",
+        "category": "Online Gas Detector",
+        "rating": 4.6,
+        "features": [
+            "Real-time gas detection",
+            "Multi-gas detection",
+            "Advanced sensors",
+            "Integrated alarm system",
+            "Cloud-compatible"
+        ],
+        "specifications": [
+            "Detection: Multi-gas detection",
+            "Sensors: High-precision sensors",
+            "Alerts: Integrated visual and audio alarms"
+        ],
+        "additionalDetails": [
+            "Power Supply: Battery-powered",
+            "Connectivity: Wi-Fi or Ethernet support",
+            "Warranty: 1 Year Limited"
+        ],
+        "fullDescription": "The Online Gas Detector is an essential tool for industries such as manufacturing, oil and gas, and laboratories, providing continuous, real-time monitoring of hazardous gases."
+    },
+    {
+        "id": "39",
+        "name": "Single Channel Portable Gas Detector",
+        "price": 399.99,
+        "description": "The Single Channel Portable Gas Detector by TUV India Private Ltd. is a compact and versatile solution designed to ensure safety in various industrial settings.",
+        "image": "/images/products/gas/gas2.avif",
+        "category": "Online Gas Detector",
+        "rating": 4.6,
+        "features": [
+            "Plug-in Sensor",
+            "Portable Design",
+            "Simple Calibration",
+            "Digital Display",
+            "Customizable Alarms"
+        ],
+        "specifications": [
+            "Digital display with backlight",
+            "User-settable alarms",
+            "Optional data logging"
+        ],
+        "additionalDetails": [
+            "Certified by CIMFR, BIS, and PESO",
+            "Warranty: 1 Year"
+        ],
+        "fullDescription": "The Single Channel Portable Gas Detector by TUV India Private Ltd. is a compact and versatile solution designed to ensure safety in various industrial settings."
+    },
+    {
+        "id": "40",
+        "name": "Industrial Fan Wireness",
+        "price": 499.99,
+        "description": "The Industrial Fan Wireness is a powerful, high-efficiency fan designed for large-scale industrial applications, offering exceptional airflow and energy savings.",
+        "image": "/images/products/fan/indusfan.jpeg",
+        "category": "Industrial Fan Wireness",
+        "rating": 4.5,
+        "features": [
+            "High-efficiency motor",
+            "Wirelessly controlled",
+            "Durable construction",
+            "Energy-saving design",
+            "Adjustable speed"
+        ],
+        "specifications": [
+            "Motor: High-efficiency motor",
+            "Control: Wireless control",
+            "Size: Available in different sizes"
+        ],
+        "additionalDetails": [
+            "Power Supply: Compatible with industrial electrical systems",
+            "Warranty: 1 Year Limited"
+        ],
+        "fullDescription": "The Industrial Fan Wireness is designed to deliver exceptional airflow while being energy-efficient and easy to control wirelessly."
+    },
+    {
+        "id": "41",
+        "name": "Tools",
+        "price": 149.99,
+        "description": "Non-Sparking Tools are essential hand tools made from materials that do not produce sparks, making them ideal for use in hazardous environments.",
+        "image": "/images/products/tool/tool2.jpg",
+        "category": "Safety Tools",
+        "rating": 4.8,
+        "features": [
+            "Made from non-sparking materials",
+            "Safe for explosive environments",
+            "Durable and corrosion-resistant",
+            "Ergonomically designed"
+        ],
+        "specifications": [
+            "Material: Non-sparking metals such as brass and bronze",
+            "Safety: Designed for hazardous areas"
+        ],
+        "additionalDetails": [
+            "Material: Non-sparking metals",
+            "Warranty: 1 Year Limited"
+        ],
+        "fullDescription": "Non-Sparking Tools are specially designed for use in hazardous areas where there is a risk of explosion or fire."
+    },
+    {
+        "id": "42",
+        "name": "Insulated Tool Kit",
+        "price": 199.99,
+        "description": "This assorted toolkit is compiled with the most commonly used tools and sizes when performing electrical maintenance and operations.",
+        "image": "https://res.cloudinary.com/rsc/image/upload/b_rgb:FFFFFF,c_pad,dpr_1.0,f_auto,q_auto,w_700/c_pad,w_700/R9111534-01",
+        "category": "Safety Tools",
+        "rating": 4.9,
+        "features": [
+            "Includes a wide range of insulated tools",
+            "Made with high-quality, non-conductive materials",
+            "Durable and lightweight",
+            "Compliant with IEC 60900"
+        ],
+        "specifications": [
+            "Material: High-quality, non-conductive materials",
+            "Safety: Designed for use in live electrical systems"
+        ],
+        "additionalDetails": [
+            "Material: Non-conductive and insulated materials",
+            "Warranty: 1 Year Limited"
+        ],
+        "fullDescription": "The Insulated Tool Kit is an essential collection of tools designed specifically for safe electrical maintenance and operations."
+    },
+    {
+        "id": "43",
+        "name": "Rubber Speed Bump",
+        "price": 79.99,
+        "description": "Rubber Speed Bumps are durable traffic calming devices designed to slow down vehicles in parking lots, driveways, and residential areas.",
+        "image": "/images/products/traffic/rubberbump.jfif",
+        "category": "Traffic Safety Products",
+        "rating": 4.7,
+        "features": [
+            "Made from recycled rubber",
+            "Weather-resistant",
+            "Reflective strips",
+            "Modular design",
+            "Slip-resistant surface"
+        ],
+        "specifications": [
+            "Material: Recycled rubber",
+            "Visibility: Reflective strips for nighttime visibility",
+            "Design: Modular sections"
+        ],
+        "additionalDetails": [
+            "Material: Recycled rubber",
+            "Installation: Easy installation with pre-drilled holes",
+            "Warranty: 1 Year Limited"
+        ],
+        "fullDescription": "Rubber Speed Bumps are designed to effectively reduce vehicle speeds in areas requiring enhanced safety measures."
+    },
+    {
+        "id": "44",
+        "name": "Convex Mirror",
+        "price": 59.99,
+        "description": "Convex Mirrors are essential safety devices designed to provide a wide-angle view, reducing blind spots and enhancing visibility in parking lots, driveways, warehouses, and roads.",
+        "image": "/images/products/traffic/mirror.webp",
+        "category": "Traffic Safety Products",
+        "rating": 4.8,
+        "features": [
+            "Wide-angle viewing",
+            "Durable and weather-resistant",
+            "Shatterproof polycarbonate lens",
+            "Adjustable mounting brackets"
+        ],
+        "specifications": [
+            "Material: Polycarbonate lens with durable housing",
+            "Sizes: Available in multiple diameters",
+            "Mounting: Adjustable brackets included"
+        ],
+        "additionalDetails": [
+            "Material: Polycarbonate lens with durable housing",
+            "Warranty: 1 Year Limited"
+        ],
+        "fullDescription": "Convex Mirrors are designed to enhance visibility and safety by providing a wide-angle view in areas with limited sightlines."
+    },
+    {
+        "id": "45",
+        "name": "Cable Protector",
+        "price": 29.99,
+        "description": "Cable Protectors are designed to prevent trip hazards and protect cables from damage in high-traffic areas such as offices, warehouses, and construction sites.",
+        "image": "/images/products/traffic/cable.webp",
+        "category": "Traffic Safety Products",
+        "rating": 4.6,
+        "features": [
+            "Durable and non-slip surface",
+            "High weight capacity",
+            "Multiple channels for organizing cables",
+            "Interlocking design"
+        ],
+        "specifications": [
+            "Material: Heavy-duty polyurethane",
+            "Load Capacity: Supports up to 10,000 lbs per axle",
+            "Installation: Interlocking design"
+        ],
+        "additionalDetails": [
+            "Material: Heavy-duty polyurethane",
+            "Warranty: 1 Year Limited"
+        ],
+        "fullDescription": "Cable Protectors are essential for safeguarding cables and minimizing trip hazards in busy environments."
+    },
+    {
+        "id": "46",
+        "name": "Wall Protector",
+        "price": 39.99,
+        "description": "Wall Protectors safeguard walls from impacts, scrapes, and wear—ideal for high-traffic areas in homes, offices, and industrial settings.",
+        "image": "/images/products/traffic/wall.jfif",
+        "category": "Traffic Safety Products",
+        "rating": 4.7,
+        "features": [
+            "Durable construction to absorb impacts and prevent wall damage",
+            "Easy-to-install design with adhesive backing or screw mounts",
+            "Resistant to scratches, dents, and wear over time",
+            "Available in various sizes and finishes to match interiors",
+            "Low-maintenance and easy-to-clean surface"
+        ],
+        "specifications": [
+            "Material: High-impact resistant rubber or plastic",
+            "Installation: Adhesive backing or screw mounts included",
+            "Sizes: Multiple lengths and heights available",
+            "Finish: Textured or smooth options"
+        ],
+        "additionalDetails": [
+            "Protects walls from furniture and equipment impacts",
+            "Weather-resistant and UV-stabilized for long life",
+            "Custom lengths available on request",
+            "Warranty: 1 Year Limited"
+        ],
+        "fullDescription": "Wall Protectors are engineered to prevent damage to walls caused by daily wear, impacts, and equipment contact. They are available in multiple sizes and finishes, install quickly using adhesive backing or screws, and are made from high-impact materials to ensure long-term durability. Suitable for hallways, garages, parking areas, and industrial facilities."
+    },
+    {
+        "id": "47",
+        "name": "Flap Delineator",
+        "price": 24.99,
+        "description": "Flap Delineators are flexible and durable road safety devices designed to guide and alert drivers.",
+        "image": "/images/products/traffic/flapdel.jfif",
+        "category": "Traffic Safety Products",
+        "rating": 4.5,
+        "features": [
+            "Flexible design to withstand impact",
+            "High-visibility reflective strips",
+            "Durable materials",
+            "Easy installation"
+        ],
+        "specifications": [
+            "Material: High-grade rubber or plastic",
+            "Reflective: High-intensity reflective tape",
+            "Installation: Simple mounting options"
+        ],
+        "additionalDetails": [
+            "Material: Flexible rubber or plastic construction",
+            "Warranty: 1 Year Limited"
+        ],
+        "fullDescription": "Flap Delineators are ideal for traffic control and safety applications, providing clear and visible guidance for vehicles and pedestrians."
+    },
+    {
+        "id": "48",
+        "name": "Reflective Safety Vests",
+        "price": 14.99,
+        "description": "Reflective Safety Vests are essential for ensuring high visibility and safety in low-light and high-traffic environments.",
+        "image": "/images/products/traffic/vest.webp",
+        "category": "Traffic Safety Products",
+        "rating": 4.9,
+        "features": [
+            "High-visibility fluorescent fabric",
+            "Reflective strips",
+            "Lightweight and breathable",
+            "Adjustable sizing",
+            "Multiple pockets"
+        ],
+        "specifications": [
+            "Material: Lightweight polyester fabric with reflective tape",
+            "Visibility: 360° reflective coverage",
+            "Sizing: Adjustable straps"
+        ],
+        "additionalDetails": [
+            "Material: Durable polyester fabric with reflective tape",
+            "Certifications: ANSI/ISEA 107 compliant",
+            "Warranty: 6 Months Limited"
+        ],
+        "fullDescription": "Reflective Safety Vests are designed to provide maximum visibility and safety in various working and outdoor environments."
+    },
+    {
+        "id": "49",
+        "name": "Rectangular Dock Bumpers",
+        "price": 74.99,
+        "description": "Rectangular Dock Bumpers are heavy-duty protective devices designed to absorb impacts and prevent damage to docks, vehicles, and loading equipment.",
+        "image": "/images/products/traffic/bumpers.webp",
+        "category": "Traffic Safety Products",
+        "rating": 4.8,
+        "features": [
+            "Heavy-duty construction",
+            "Resistant to weather and UV exposure",
+            "Pre-drilled mounting holes",
+            "Low-maintenance"
+        ],
+        "specifications": [
+            "Material: High-density rubber",
+            "Design: Rectangular shape for optimal coverage",
+            "Installation: Pre-drilled holes for secure mounting"
+        ],
+        "additionalDetails": [
+            "Material: Reinforced rubber with steel support options",
+            "Warranty: 1 Year Limited"
+        ],
+        "fullDescription": "Rectangular Dock Bumpers are engineered to safeguard loading docks, vehicles, and equipment from accidental collisions and wear."
+    },
+    {
+        "id": "50",
+        "name": "D-Type Dock Bumpers Manufacturers & Suppliers",
+        "price": 89.99,
+        "description": "D-Type Dock Bumpers are robust and versatile protective solutions designed to shield docks, vehicles, and equipment from impact damage.",
+        "image": "/images/products/traffic/dtype.jpg",
+        "category": "Traffic Safety Products",
+        "rating": 4.7,
+        "features": [
+            "D-shaped profile for enhanced impact absorption",
+            "High-density rubber construction",
+            "Weather and UV-resistant material",
+            "Pre-drilled mounting holes"
+        ],
+        "specifications": [
+            "Material: High-grade rubber",
+            "Design: D-shaped profile for effective impact mitigation"
+        ],
+        "additionalDetails": [
+            "Material: Reinforced rubber",
+            "Warranty: 1 Year Limited"
+        ],
+        "fullDescription": "D-Type Dock Bumpers are specifically designed to provide superior protection against vehicle impacts, reducing the risk of damage to docks and loading equipment."
+    },
+    {
+        "id": "51",
+        "name": "Industrial Fan Safety Net Cover for Finger Protection",
+        "price": 19.99,
+        "description": "Industrial Fan Safety Net Covers are designed to protect fingers and prevent debris from entering fan blades.",
+        "image": "/images/products/fan/fan4.jfif",
+        "category": "Industrial Fan Wireness",
+        "rating": 4.6,
+        "features": [
+            "High-strength netting",
+            "Durable and lightweight material",
+            "Easy-to-install",
+            "Allows airflow while protecting"
+        ],
+        "specifications": [
+            "Material: Nylon or polyester netting with reinforced edges",
+            "Sizes: Compatible with fan diameters from 18” to 48”"
+        ],
+        "additionalDetails": [
+            "Material: Nylon or polyester netting with reinforced edges",
+            "Warranty: 6 Months Limited"
+        ],
+        "fullDescription": "Industrial Fan Safety Net Covers are essential for enhancing safety in workplaces where industrial fans are used."
+    }
+]

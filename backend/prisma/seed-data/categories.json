@@ -1,0 +1,86 @@
+[
+    {
+        "id": "mats",
+        "name": "Industrial Mats",
+        "image": "@/assets/categories/industrial-mats.jpg",
+        "description": "Premium floor mats for industrial safety and comfort"
+    },
+    {
+        "id": "hygiene",
+        "name": "Hygiene Products",
+        "image": "@/assets/categories/hygiene-products.jpg",
+        "description": "Touchless dispensers and sanitization solutions"
+    },
+    {
+        "id": "fire-safety",
+        "name": "Fire Safety",
+        "image": "@/assets/categories/fire-safety.jpg",
+        "description": "Complete fire protection equipment and systems"
+    },
+    {
+        "id": "lockout-tagout",
+        "name": "Lockout Tagout",
+        "image": "@/assets/categories/lockout-tagout.jpg",
+        "description": "Safety systems to prevent accidental machine startup"
+    },
+    {
+        "id": "ladders",
+        "name": "Safety Ladders",
+        "image": "@/assets/categories/industrial-ladders.jpg",
+        "description": "FRP and aluminum ladders for safe access"
+    },
+    {
+        "id": "automation",
+        "name": "Automation",
+        "image": "@/assets/categories/automation-products.jpg",
+        "description": "Parking barriers, metal detectors, and more"
+    },
+    {
+        "id": "safety-tools",
+        "name": "Safety Tools",
+        "image": "@/assets/categories/non-sparking-tools.jpg",
+        "description": "Non-sparking and electrical safety tools"
+    },
+    {
+        "id": "lighting",
+        "name": "Lighting",
+        "image": "@/assets/categories/flameproof-lights.jpg",
+        "description": "Flameproof and industrial lighting solutions"
+    },
+    {
+        "id": "waste-management",
+        "name": "Waste Management",
+        "image": "@/assets/categories/waste-management.jpg",
+        "description": "Bins and waste disposal solutions"
+    },
+    {
+        "id": "traffic-safety",
+        "name": "Traffic Safety Products",
+        "image": "@/assets/categories/traffic-safety.jpg",
+        "description": "Speed bumps, mirrors, delineators, and dock bumpers."
+    },
+    {
+        "id": "first-aid",
+        "name": "First Aid Center",
+        "image": "@/assets/categories/first-aid.jpg",
+        "description": "Wheelchairs, examination tables, and medical supplies."
+    },
+    {
+        "id": "eye-wash-shower",
+        "name": "SS Eye Wash Shower",
+        "image": "@/assets/categories/eye-wash-shower.jpg",
+        "description": "Emergency eye wash and shower stations."
+    },
+    {
+        "id": "gas-detector",
+        "name": "Online Gas Detector",
+        "image": "@/assets/categories/gas-detector.jpg",
+        "description": "Fixed and portable gas detection systems."
+    },
+    {
+        "id": "industrial-fans",
+        "name": "Industrial Fan Wireness",
+        "image": "@/assets/categories/industrial-fans.jpg",
+        "description": "High-efficiency industrial fans and safety covers."
+    }
+]

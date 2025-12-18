@@ -1,0 +1,120 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Admin {
+  id        String   @id @default(uuid())
+  name      String?
+  email     String   @unique
+  password  String
+  role      String   @default("admin")
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Order {
+  id        String      @id @default(cuid())
+  name      String
+  email     String
+  phone     String
+  company   String?
+  notes     String?
+  status    String      @default("pending") // pending / processing / completed / cancelled
+  total     Float
+  createdAt DateTime    @default(now())
+  updatedAt DateTime    @updatedAt
+  items     OrderItem[]
+}
+
+model OrderItem {
+  id           String   @id @default(cuid())
+  orderId      String
+  order        Order    @relation(fields: [orderId], references: [id])
+  productId    Int? // optional FK to Product (matches Product.id type)
+  product      Product? @relation(fields: [productId], references: [id])
+  productName  String
+  productSlug  String?
+  categoryName String?
+  price        Float
+  quantity     Int
+  createdAt    DateTime @default(now())
+}
+
+model YoutubeLink {
+  id        String   @id @default(uuid())
+  title     String
+  embedSrc  String   @unique
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@map("youtube_links")
+}
+
+model Popup {
+  id        String   @id @default(cuid())
+  title     String
+  message   String
+
+  imageUrl  String
+
+  startDate DateTime
+  endDate   DateTime
+  isActive  Boolean  @default(true)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+
+model Product {
+  id Int @id @default(autoincrement())
+
+  name String
+  slug String @unique
+  sku  String? @unique
+
+  price Decimal? @db.Decimal(10, 2)
+
+  shortDescription String?
+  fullDescription  String? @db.Text
+
+  imageUrl      String?
+  imagePublicId String?
+
+  rating   Float?
+  featured Boolean @default(false)
+  stock    Int @default(0)
+
+  features          Json?
+  specifications    Json?
+  additionalDetails Json?
+
+  // Relations
+  category   Category @relation(fields: [categoryId], references: [id])
+  categoryId Int
+
+  orderItems OrderItem[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([categoryId])
+  @@index([featured])
+}
+
+model Category {
+  id            Int       @id @default(autoincrement())
+  slug          String    @unique
+  name          String
+  description   String?
+  imageUrl      String?
+  imagePublicId String?
+  products      Product[]
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+}
